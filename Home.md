@@ -1,11 +1,11 @@
 ## Sequence Diagram of Front-end/Back-end Communications
-Author:
+Author: Will 
 
 ## Initial UML Class Diagram from Project 2
-Author: 
+Author: Hunter
 
 ## Expected UML Class Diagram
-Author: 
+Author: Francisco
 
 ## Implemented UML Class Diagram
-Author:
+Author: Ethan
