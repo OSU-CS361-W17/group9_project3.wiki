@@ -19,10 +19,17 @@
 
 ## Francisco 
          Card: 
+         - As a player, I want to have civilian ships that sink with one hit, so that the Battleship game is more interesting.
  
          Conversation:
-
+         - create a civilian class that inherits from ship and is armor less and has no stealth
+         - one hit should count as hitting every cell in that ship
+         - clipper and dinghy are the only ships
+ 
          Confirmation:
+         - check that one hit anywhere on a civilian ship sinks it
+         - check that this function only happens to civilian ships
+
 
 ## Will
          Card: 
