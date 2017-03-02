@@ -24,7 +24,7 @@
          Conversation:
          - create a civilian class that inherits from ship and is armor less and has no stealth
          - one hit should count as hitting every cell in that ship
-         - clipper and dinghy are the only ships
+         - clipper and dinghy are the only civilian ships in the game
  
          Confirmation:
          - check that one hit anywhere on a civilian ship sinks it
