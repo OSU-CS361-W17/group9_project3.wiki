@@ -5,6 +5,7 @@ Author: Will
 Author: Hunter
 
 ## Expected UML Class Diagram
+!(http://i349.photobucket.com/albums/q374/fbolanos806bolanosf/ClassDiagram-page-001_zpsxrpyqvo2.jpg)
 Author: Francisco
 
 ## Implemented UML Class Diagram
