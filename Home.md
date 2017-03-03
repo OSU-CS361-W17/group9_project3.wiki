@@ -1,6 +1,6 @@
 ## Sequence Diagram of Front-end/Back-end Communications
 Author: Will 
-![](http://i.imgur.com/mmh5pBj.png)
+![](http://i.imgur.com/C1osTtV.png)
 ## Initial UML Class Diagram from Project 2
 Author: Hunter
 
