@@ -1,9 +1,23 @@
 ## Ethan 
-         Card:
-
+         Card 1: 
+         - As a player, I want the scan, fire, and new game buttons disabled until all the ships are placed so that the game logic isn't broken.
          Conversation:
-         
+         - Implement an isShipPlaced() function in the front end. When displaying the game state, check to see if all the ships are placed before enabling buttons
+         - Make sure only place and randomize buttons are available when all ships aren't placed
          Confirmation:
+         - Check that place and randomize buttons are only available when ships aren't placed
+         - Check that fire, scan, and new game buttons are only available when all ships are placed.
+
+         Card 2: 
+         - As a player, I want a central info box to display alerts so that intrusive HTML alerts don't ruin the flow of gameplay
+         Conversation:
+         - Put a text area in-between the two game-boards
+         - Whenever a alert occurs, shade the text box yellow and display the message
+
+         Confirmation:
+         - Check that the alerts occur when somebody wins
+         - Check that alerts occur when a scan is run
+         - Check that alerts occur when invalid ship placement happens
 
 ## Hunter
          Card:
