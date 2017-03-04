@@ -9,3 +9,5 @@ Author: Francisco
 
 ## Implemented UML Class Diagram
 Author: Ethan
+![](http://imgur.com/a/Cy3Cb.png)
+
